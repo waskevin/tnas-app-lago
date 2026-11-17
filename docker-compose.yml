@@ -1,0 +1,9 @@
+services:
+  lago:
+    image: 
+getlago/lago
+:
+v1.57.0
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
