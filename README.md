@@ -45,7 +45,6 @@ docker run -d --name lago --restart unless-stopped -e TZ=Asia/Shanghai getlago/l
 - 上游：https://www.getlago.com/
 - 镜像：https://hub.docker.com/r/getlago/lago
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
