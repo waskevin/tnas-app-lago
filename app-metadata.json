@@ -8,5 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Lago container application prepared for TerraMaster TOS"
+  "description": "Usage metering, subscription and billing platform for SaaS workloads on TerraMaster TOS"
 }
