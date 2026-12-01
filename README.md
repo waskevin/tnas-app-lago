@@ -4,7 +4,7 @@ Lago  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 ## 应用简介
 
-Lago 是一个可在自有 NAS 上运行的容器应用。
+Lago 是面向 SaaS 的用量计量、订阅和账单管理平台，可在自有 NAS 上运行并提供计费相关 Web/API 服务。
 
 - 上游项目：https://www.getlago.com/
 - Docker 镜像：getlago/lago:v1.57.0
