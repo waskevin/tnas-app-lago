@@ -6,6 +6,8 @@ Lago  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 Lago 是面向 SaaS 的用量计量、订阅和账单管理平台，可在自有 NAS 上运行并提供计费相关 Web/API 服务。
 
+本 TOS 编排将容器 80 端口映射为 NAS 端口 10081，并将应用数据持久化到命名卷 `lago_data:/data`；卸载前应按 TOS 流程备份并确认是否保留该卷。
+
 - 上游项目：https://www.getlago.com/
 - Docker 镜像：getlago/lago:v1.57.0
 - 项目仓库：https://github.com/waskevin/tnas-app-lago

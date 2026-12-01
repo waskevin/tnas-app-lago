@@ -2,5 +2,12 @@ services:
   lago:
     image: getlago/lago:v1.57.0
     restart: unless-stopped
+    ports:
+      - "10081:80"
+    volumes:
+      - lago_data:/data
     environment:
       TZ: Asia/Shanghai
+
+volumes:
+  lago_data:
